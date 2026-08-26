@@ -27,6 +27,3 @@ The goal of this project was to **improve my frontend skills** and gain practica
 
 ⭐ **A practice project created as part of my web development learning journey.**
 
-GitHub recommends having a README because it's often the first thing visitors see and can explain what the project does and how it was built. ([GitHub Docs][1])
-
-[1]: https://docs.github.com/en/repositories/creating-and-managing-repositories/best-practices-for-repositories?utm_source=chatgpt.com "Best practices for repositories - GitHub Docs"
